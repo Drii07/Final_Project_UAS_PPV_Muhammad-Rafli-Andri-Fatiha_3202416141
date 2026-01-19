@@ -1,0 +1,25 @@
+Panduan Pengguna Sistem Inventory Alat Karate
+
+Menu Inventory / Master Barang
+
+Menu Inventory digunakan untuk mengelola data alat karate. 
+Pengguna dapat menambahkan barang baru dengan mengisi nama barang, kategori, harga, dan stok awal, lalu menekan tombol Simpan Barang. 
+Data barang yang tersimpan akan ditampilkan dalam bentuk tabel berisi ID barang, nama, kategori, harga, dan stok, serta diperbarui secara otomatis setelah penambahan data.
+
+Menu Stok Masuk
+
+Menu Stok Masuk digunakan untuk mencatat penambahan stok alat karate.
+Pengguna memilih barang melalui Combo Box, memasukkan jumlah stok yang ditambahkan, lalu menekan tombol Simpan Transaksi.
+Sistem akan menambah stok secara otomatis dan menyimpan data transaksi ke riwayat transaksi.
+
+Menu Penjualan
+
+Menu Penjualan digunakan untuk mencatat transaksi penjualan alat karate.
+Pengguna memilih barang yang akan dijual, memasukkan jumlah penjualan, dan sistem akan memvalidasi ketersediaan stok.
+Setelah tombol Simpan Transaksi ditekan, stok akan berkurang secara otomatis dan total harga penjualan dihitung oleh sistem.
+
+Menu Riwayat Transaksi
+
+Menu Riwayat Transaksi menampilkan seluruh transaksi stok masuk dan penjualan.
+Informasi yang ditampilkan meliputi tanggal transaksi, nama barang, jenis transaksi, jumlah, total harga, dan stok akhir.
+Menu ini membantu pengguna memantau pergerakan stok secara terstruktur.
